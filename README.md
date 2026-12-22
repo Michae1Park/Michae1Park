@@ -2,7 +2,7 @@
 
 I'm an AI/ML engineer working on agentic systems, evaluation, and post-training. I've shipped AI agents and real-time speech recognition on servers and edge devices.
 
-Before that, I spent years as a robotics and AI research engineer, leading funded projects as Principal Investigator and taking robots from the lab to commercial field trials.
+Before that, I spent years as a robotics and AI research engineer, leading funded R&D projects and taking robots from the lab to commercial field trials.
 
 [![Website](https://img.shields.io/badge/Website-mpark.dev-222?style=flat-square)](https://mpark.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michael-park-v)
