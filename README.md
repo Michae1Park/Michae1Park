@@ -7,7 +7,7 @@ Before that, I spent years as a robotics and AI research engineer, leading funde
 [![Website](https://img.shields.io/badge/Website-mpark.dev-222?style=flat-square)](https://mpark.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michael-park-v)
 
-### Featured work
+### Featured personal projects
 
 | Area | Project | Highlights |
 |---|---|---|
